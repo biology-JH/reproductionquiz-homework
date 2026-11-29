@@ -254,6 +254,7 @@ export default function HomeworkApp() {
             </div>
             <p className="welcome-note">Original teacher-created practice in Cambridge-style formats. This is not an official Cambridge assessment.</p>
           </section>
+          <div className="welcome-gate-stack">
           <form className="gate-card" onSubmit={unlockExam}>
             <p className="eyebrow">GATE 01 <span className="gate-line" /></p>
             <h2>Choose one track</h2>
@@ -309,6 +310,7 @@ export default function HomeworkApp() {
           <div className="creator-credit">
             <img src="/created-by-ms-joyce-ho.gif" width={50} height={50} alt="" />
             <strong>Created by Ms. Joyce Ho</strong>
+          </div>
           </div>
         </div>
         <footer className="site-footer welcome-footer">
@@ -403,7 +405,7 @@ export default function HomeworkApp() {
           );
         })}
 
-        <section className="marking-gate" id="marking-gate" aria-labelledby="marking-title">
+        <section className={`marking-gate${result ? " results-complete" : " exam-in-progress"}`} id="marking-gate" aria-labelledby="marking-title">
           {!result ? (
             <>
               <div className="marking-copy">
@@ -431,7 +433,6 @@ export default function HomeworkApp() {
               </form>
             </>
           ) : (
-          <>
             <section className="results-panel" id="results-panel" aria-live="polite">
               <div className="result-heading">
                 <div>
@@ -499,12 +500,11 @@ export default function HomeworkApp() {
                 </div>
               )}
             </section>
-            <div className="creator-credit">
-              <img src="/created-by-ms-joyce-ho.gif" width={50} height={50} alt="" />
-              <strong>Created by Ms. Joyce Ho</strong>
-            </div>
-          </>
           )}
+          <div className="creator-credit">
+            <img src="/created-by-ms-joyce-ho.gif" width={50} height={50} alt="" />
+            <strong>Created by Ms. Joyce Ho</strong>
+          </div>
         </section>
       </div>
       <footer className="site-footer">
