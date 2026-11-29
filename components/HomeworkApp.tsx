@@ -427,6 +427,7 @@ export default function HomeworkApp() {
               </form>
             </>
           ) : (
+          <>
             <section className="results-panel" id="results-panel" aria-live="polite">
               <div className="result-heading">
                 <div>
@@ -494,6 +495,11 @@ export default function HomeworkApp() {
                 </div>
               )}
             </section>
+            <div className="creator-credit">
+              <img src="/created-by-ms-joyce-ho.gif" width={50} height={50} alt="" />
+              <strong>Created by Ms. Joyce Ho</strong>
+            </div>
+          </>
           )}
         </section>
       </div>

@@ -127,6 +127,18 @@ h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; le
 .ai-marking-status { margin: 13px 0 0; color: var(--forest); font-size: max(24px, 12px); font-weight: 700; }
 
 .results-panel { grid-column: 1 / -1; width: 100%; }
+.creator-credit {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: right;
+}
+.creator-credit img { display: block; width: 50px; height: 50px; flex: 0 0 50px; object-fit: contain; }
 .result-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
 .result-heading h2 { margin: 0; color: var(--forest-dark); font-size: max(24px, 34px); }
 .score-stamp { display: flex; flex-direction: column; align-items: center; min-width: 116px; padding: 10px 15px; border: 1px solid #d6c18f; background: #f6f0df; color: var(--forest); }
