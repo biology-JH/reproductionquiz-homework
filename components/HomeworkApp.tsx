@@ -306,6 +306,10 @@ export default function HomeworkApp() {
             </button>
             <p className="privacy-note">The Homework Password is checked by the server and is never saved. Answers autosave locally only after access is granted.</p>
           </form>
+          <div className="creator-credit">
+            <img src="/created-by-ms-joyce-ho.gif" width={50} height={50} alt="" />
+            <strong>Created by Ms. Joyce Ho</strong>
+          </div>
         </div>
         <footer className="site-footer welcome-footer">
           <span>REPRODUCTION MASTERY</span><span>Chapter 16 practice · Not an official Cambridge assessment</span>
